@@ -36,7 +36,7 @@ Reúne el perfil de compra y la calidad de los registros por cliente:
 - El rango de **26 a 35 años** concentra la mayor actividad (3,1 mil transacciones), seguido por el grupo de **18 a 25 años** (2,3 mil).
 - Muestra la distribución por programa de fidelidad, métodos de pago y locación de consumo.
 
-![Vista Clientes](img/pagina_1_clientes.jpeg)
+![Vista Clientes](Proyecto%20Ventas%20de%20Cafeter%C3%ADa/IMG/pagina_1_clientes.jpeg)
 
 ### Página 2: Temporalidad
 Revisa el movimiento mensual y trimestral junto con el volumen por producto:
@@ -44,9 +44,9 @@ Revisa el movimiento mensual y trimestral junto con el volumen por producto:
 - Los trimestres **Q2 y Q4** agrupan la mayor frecuencia de clientes (936 y 927).
 - Incluye un tooltip personalizado sobre los productos para consultar el total de ventas de cada artículo al pasar el cursor.
 
-![Vista Temporalidad](img/pagina_2_temporalidad.jpeg)
+![Vista Temporalidad](Proyecto%20Ventas%20de%20Cafeter%C3%ADa/IMG/pagina_2_temporalidad.jpeg)
 
-![Tooltip de ventas por producto](img/tooltip_productos.jpeg)
+![Tooltip de ventas por producto](Proyecto%20Ventas%20de%20Cafeter%C3%ADa/IMG/tooltip_productos.jpeg)
 
 ## Mejoras detectadas tras la revisión
 
