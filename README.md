@@ -48,13 +48,6 @@ Revisa el movimiento mensual y trimestral junto con el volumen por producto:
 
 ![Tooltip de ventas por producto](Proyecto%20Ventas%20de%20Cafeter%C3%ADa/IMG/tooltip_productos.jpeg)
 
-## Mejoras detectadas tras la revisión
-
-Al revisar el tablero final antes de publicarlo, identifiqué tres ajustes visuales para corregir en una próxima versión:
-1. Cambiar la agregación del eje X en el gráfico de dispersión de productos de suma a promedio, para mostrar el precio unitario real de cada producto.
-2. Ordenar los rangos de edad en secuencia ascendente en el gráfico de barras mediante una columna auxiliar de orden.
-3. Diferenciar de forma más explícita en los títulos de las tarjetas de calidad los registros con producto desconocido frente a los registros con fecha en blanco.
-
 ## Herramientas utilizadas
 
 - Power BI Desktop (Power Query, modelado de datos, DAX y tema personalizado en JSON)
